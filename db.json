@@ -1,0 +1,68 @@
+{
+  "cafes": [
+    {
+      "id": 1,
+      "titulo": "Café coado",
+      "descricao": "Café preparado pelo método de filtragem.",
+      "ingredientes": ["Café", "Água Quente"],
+      "preco": 4.90,
+      "imagem": "static/img/cafes/8.jpg"
+    },
+    {
+      "id": 2,
+      "titulo": "Café espresso",
+      "descricao": "Uma forma concentrada de café com sabor encorpado.",
+      "ingredientes": ["Espresso"],
+      "preco": 7.90,
+      "imagem": "static/img/cafes/5.jpg"
+    },
+    {
+      "id": 3,
+      "titulo": "Cappuccino",
+      "descricao": "Bebida de café à base de espresso, leite vaporizado e espuma.",
+      "ingredientes": ["Espresso", "Leite Vaporizado", "Espuma"],
+      "preco": 9.90,
+      "imagem": "static/img/cafes/4.jpg"
+    },
+    {
+      "id": 4,
+      "titulo": "Macchiato",
+      "descricao": "Uma bebida de café espresso com uma pequena quantidade de leite espumado.",
+      "ingredientes": ["Espresso", "Espuma de Leite"],
+      "preco": 4.00,
+      "imagem": "static/img/cafes/3.jpg"
+    },
+    {
+      "id": 5,
+      "titulo": "Americano",
+      "descricao": "Um tipo de bebida de café preparada diluindo um espresso com água quente.",
+      "ingredientes": ["Espresso", "Água Quente"],
+      "preco": 3.50,
+      "imagem": "static/img/cafes/2.jpg"
+    },
+    {
+      "id": 6,
+      "titulo": "Mochaccino",
+      "descricao": "Uma variação do cappuccino, com adição de chocolate.",
+      "ingredientes": ["Espresso", "Leite Vaporizado", "Chocolate"],
+      "preco": 10.50,
+      "imagem": "static/img/cafes/1.jpg"
+    },
+    {
+      "id": 7,
+      "titulo": "Chocolate quente",
+      "descricao": "Bebida quente feita com cacau em pó.",
+      "ingredientes": ["Chocolate", "Leite"],
+      "preco": 14.90,
+      "imagem": "static/img/cafes/7.jpg"
+    },
+    {
+      "id": 8,
+      "titulo": "Chocolate quente com creme",
+      "descricao": "Chocolate quente finalizado com creme.",
+      "ingredientes": ["Chocolate", "Leite", "Creme"],
+      "preco": 14.90,
+      "imagem": "static/img/cafes/6.jpg"
+    }
+  ]
+}
